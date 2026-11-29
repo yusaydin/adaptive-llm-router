@@ -1,0 +1,18 @@
+{"prompt": "Hi! How are you?", "expected_tier": "small"}
+{"prompt": "Merhaba, nasılsın?", "expected_tier": "small"}
+{"prompt": "What is the capital of Japan?", "expected_tier": "small"}
+{"prompt": "Translate 'good morning' into Spanish.", "expected_tier": "small"}
+{"prompt": "Thanks, that helped.", "expected_tier": "small"}
+{"prompt": "Fotosentez nedir?", "expected_tier": "small"}
+{"prompt": "Write a short, friendly reminder message for my team about tomorrow's standup.", "expected_tier": "medium"}
+{"prompt": "Summarize the main idea of supply and demand in two paragraphs for a high school student.", "expected_tier": "medium"}
+{"prompt": "Explain why the sky is blue.", "expected_tier": "medium"}
+{"prompt": "Write a Python function that checks whether a string is a palindrome.", "expected_tier": "medium"}
+{"prompt": "Bu SQL sorgusunda neden hata alıyorum? SELECT name FROM users WHERE age > 18 ORDER name;", "expected_tier": "medium"}
+{"prompt": "What's the latest news about the euro exchange rate today?", "expected_tier": "medium"}
+{"prompt": "Compare PostgreSQL and MongoDB for a startup building a social app. Explain the trade-offs in consistency, scaling and developer experience.", "expected_tier": "large"}
+{"prompt": "Design a rate limiter for a distributed API gateway. Explain the algorithm, the data structures, how you would handle clock skew, and analyze the failure modes step by step.", "expected_tier": "large"}
+{"prompt": "Prove that the square root of 2 is irrational, then explain why the same proof technique fails for the square root of 4.", "expected_tier": "large"}
+{"prompt": "Here is my stack trace from a Python asyncio service:\n```\nTraceback (most recent call last):\n  File \"server.py\", line 88, in handle\n    await queue.put(item)\nRuntimeError: Task got Future attached to a different loop\n```\nExplain why this happens, how to debug it, and refactor the design so it cannot happen again.", "expected_tier": "large"}
+{"prompt": "Bitirme projem için bir mimari tasarla: 1) kullanıcı promptunu analiz eden bir modül 2) model seçen bir router 3) maliyet takibi 4) değerlendirme altyapısı. Her bileşenin trade-off'larını adım adım açıkla.", "expected_tier": "large"}
+{"prompt": "Analyze this dataset plan and evaluate three strategies for handling class imbalance: oversampling, class weights and focal loss. Compare them, explain when each fails, and propose an experiment to choose between them.", "expected_tier": "large"}
